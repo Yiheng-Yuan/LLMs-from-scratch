@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+
+# Large datasets and caches
+data/
+datasets/
+cache/
+.cache/
+
+# Training logs
+runs/
+wandb/
+*.log
+
+# Credentials and environment secrets
+.env
+.env.*
+*.pem
+*.key
