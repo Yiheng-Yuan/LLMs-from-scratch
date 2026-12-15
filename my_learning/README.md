@@ -96,11 +96,11 @@ Run these commands from the repository root. Installed Python package versions a
 
 \- \[x] Development environment setup
 
-\- \[ ] Chapter 1: Understanding Large Language Models
+\- \[x] Chapter 1: Understanding Large Language Models
 
-\- \[ ] Chapter 2: Working with Text Data
+\- \[x] Chapter 2: Working with Text Data
 
-\- \[ ] Chapter 3: Coding Attention Mechanisms
+\- \[x] Chapter 3: Coding Attention Mechanisms
 
 \- \[ ] Chapter 4: Implementing a GPT Model from Scratch
 
